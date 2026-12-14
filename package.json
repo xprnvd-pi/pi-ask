@@ -111,6 +111,9 @@
     "typescript": "6.0.2",
     "ultracite": "7.6.0"
   },
+  "overrides": {
+    "cross-spawn": "^7.1.1"
+  },
   "config": {
     "commitizen": {
       "path": "./node_modules/cz-conventional-changelog"
@@ -121,7 +124,8 @@
       "@earendil-works/pi-agent-core": "0.84.1",
       "@earendil-works/pi-ai": "0.84.1",
       "@earendil-works/pi-tui": "0.84.1",
-      "@earendil-works/pi-coding-agent": "0.84.1"
+      "@earendil-works/pi-coding-agent": "0.84.1",
+      "cross-spawn": "^7.1.1"
     },
     "ignoredBuiltDependencies": [
       "lefthook"
